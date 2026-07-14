@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-wa-teal: #00A884;
+  --color-wa-teal-dark: #075E54;
+  --color-wa-green: #00A884;
+  --color-wa-light-green: #25D366;
+  --color-wa-bg: #E5DDD5;
+  --color-wa-incoming: #ffffff;
+  --color-wa-outgoing: #DCF8C6;
+  --color-wa-meta: #667781;
+}
+
+@layer base {
+  body {
+    background-color: #D1D7DB;
+    color: #111b21;
+    font-family: 'Inter', sans-serif;
+  }
+}
+
+/* Theme Utilities matching the design instructions */
+.chat-bg {
+  background-color: #efeae2;
+}
+
+.bubble-out {
+  background-color: #DCF8C6 !important;
+}
+
+.bubble-in {
+  background-color: #FFFFFF !important;
+}
+
+.glow-btn {
+  box-shadow: 0 0 15px rgba(0, 168, 132, 0.6);
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.02);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+

@@ -1,0 +1,6 @@
+{
+  "name": "JaldiRick",
+  "description": "A WhatsApp-based Auto-Rickshaw hailing simulator featuring simulated chats between Customer Priya and Driver Ramesh.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
